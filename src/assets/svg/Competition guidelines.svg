@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="41" height="41" viewBox="0 0 41 41">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#069feb"/>
+      <stop offset="1" stop-color="#0854c2"/>
+    </linearGradient>
+  </defs>
+  <g id="policy" transform="translate(0 0.358)">
+    <path id="Path_1137" data-name="Path 1137" d="M33.075,19.541a7.538,7.538,0,1,0-12.563,5.6v9.472l5.025-2.378,5.025,2.378V25.144a7.512,7.512,0,0,0,2.512-5.6ZM28.05,30.646l-2.513-1.189-2.513,1.189V26.639a7.4,7.4,0,0,0,5.025,0Zm-2.513-6.08a5.025,5.025,0,1,1,5.025-5.025A5.025,5.025,0,0,1,25.538,24.566Z" transform="translate(4.612 2.886)" fill="url(#linear-gradient)"/>
+    <rect id="Rectangle_859" data-name="Rectangle 859" width="8" height="2" transform="translate(12 16.642)" fill="#0854c2"/>
+    <rect id="Rectangle_860" data-name="Rectangle 860" width="12" height="2" transform="translate(12 9.642)" fill="#0854c2"/>
+    <path id="Path_1138" data-name="Path 1138" d="M6.513,37.175A2.515,2.515,0,0,1,4,34.663V4.513A2.515,2.515,0,0,1,6.513,2h20.1a2.515,2.515,0,0,1,2.513,2.513V9.538H26.613V4.513H6.513v30.15H19.075v2.513Z" transform="translate(1.025 0.327)" fill="url(#linear-gradient)"/>
+    <rect id="_Transparent_Rectangle_" data-name="&lt;Transparent Rectangle&gt;" width="41" height="41" transform="translate(0 -0.358)" fill="none"/>
+  </g>
+</svg>

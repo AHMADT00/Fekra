@@ -1,0 +1,63 @@
+.footer{
+    width: 100%;
+    height: 21.511vw;
+    display: flex;
+    flex-direction: column;
+}
+.footer-container{
+    height: 18.0201vw;
+    background: transparent linear-gradient(90deg,#0854c2 0%, #069FEB 100%) 0% 0% no-repeat padding-box;
+    display: flex;
+    flex-direction: var(--direction);
+    padding: 3.6458vw 6.25vw;
+    justify-content: space-between;
+}
+.designed-by-digidia{
+    display: flex;
+    justify-content: center;
+    padding: 0.313vw 0px 0.41665vw;
+}
+.designed-by-digidia img{
+    width: 25.7295vw;
+    height: 2.761vw;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.social-media{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 17.162vw;
+    height: 6.317vw;
+    margin: 2.649vw 0px;
+}
+.logo p{
+    font-family: TheSansArabic;
+    letter-spacing: 1px;
+    color: #ffffff;
+    font-size: 0.78125vw;
+    font-weight: 100;
+    margin: 0px;
+}
+.links{
+    width: 25.365vw;
+    display: flex;
+    flex-direction: var(--direction);
+    justify-content: space-between;
+}
+.links >*{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+a{
+    text-align: var(--text-align);
+    text-decoration: none;
+    color: white;
+    font: normal normal 300 1.041665vw/3.125vw TheSansArabic;
+}

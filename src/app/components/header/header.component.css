@@ -1,0 +1,170 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.9019vw 7.292vw;
+  background-color: #ffffff;
+  position: fixed;
+  top: 0;
+  right: 0px;
+  left: 0px;
+  z-index: 1000;
+  flex-direction: row;
+}
+
+.tabs {
+  /* display: contents; */
+  display: flex;
+  width: 47.5vw;
+  justify-content: space-around;
+  flex-direction: var(--direction);
+}
+.tabs div,
+.buttons {
+  display: flex;
+  align-items: center;
+}
+.buttons {
+  width: 22.5vw;
+  margin: 0 0 0 1.875vw;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.tabs div a {
+  text-decoration: none;
+  color: var(--p-color);
+  font: normal normal 300 1.145835vw/1.511vw TheSansArabic;
+  position: relative;
+}
+.tabs div a:hover {
+  font-family: TheSansArabicBold;
+  color: var(--p-color);
+}
+.selected {
+  font-family: TheSansArabicBold !important;
+  color: var(--p-color) !important;
+}
+
+.line {
+  width: 0vw;
+  position: absolute;
+  bottom: 1.8vw;
+  /* left: 23.5vw; */
+  border-top: 0.157vw solid #0797e6;
+  transition: all 500ms ease-in-out;
+}
+.buttons > * {
+  cursor: pointer;
+}
+.buttons button svg {
+  transform: translateX(1.3vw);
+  transition: transform 0.5s ease-in-out;
+  color: #069feb;
+  z-index: 3;
+  position: absolute;
+  top: 0.8vw;
+}
+
+button svg #XMLID_224_ {
+  fill: #069feb;
+  transition: fill 200ms ease-in-out;
+}
+button:hover svg #XMLID_224_ {
+  fill: white;
+}
+/* .buttons button:hover svg {
+  transform: translateX(1.5vw);
+} */
+.buttons span {
+  max-width: 2.6045vw;
+  overflow: hidden;
+  display: flex;
+  overflow-x: hidden;
+  border-radius: 120px;
+  border: 1px solid #474747;
+  align-items: center;
+}
+
+.logo {
+  width: 15vw;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logo img {
+  width: 9.4795vw;
+  height: 3.489vw;
+}
+span svg {
+  transition: all 0.3s ease-in-out;
+}
+
+span:hover #LANGUAGE_BUTTON_HOVER,
+span:hover svg {
+  transform: translateX(-2.6045vw);
+}
+span img {
+  transition: all 0.3s ease-in-out;
+  width: 2.6045vw;
+  height: 2.6045vw;
+}
+span:hover :nth-child(1) {
+  width: 0;
+  height: 0;
+}
+
+.moon {
+  fill: #474747;
+}
+
+button {
+  text-align: center;
+  width: 12.188vw;
+  background: unset;
+  font: normal normal normal 1.0417vw/0.834vw SegoeUI;
+  padding: 0.833335vw 0px;
+  border: 1px solid #454545;
+  border-radius: 10vw;
+  color: #069feb;
+  transition: all 0.3s ease-in-out, background 1ms ease-in-out;
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+  display: inline-block;
+}
+button:before {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  right: 0;
+  width: 0;
+  height: 100%;
+  background-image: linear-gradient(to right, #0e9ee6, #0854c2 63%);
+  transition: all 0.4s ease-in-out;
+  border-radius: 10rem;
+  z-index: -1;
+  opacity: 1;
+}
+
+button:hover {
+  box-shadow: inset -140px 0 0 0 #0854c2;
+  color: white;
+  padding-right: 1.25vw;
+  padding-left: 0.4166665vw;
+}
+
+button:hover:before {
+  width: 100%;
+  border-radius: 0;
+  opacity: 1;
+}
+.light:hover {
+  background-color: #077ad7;
+  transition: all 0.7s ease-in-out;
+}
+.dark_mode {
+  background-color: black;
+}
+.dark_mode_btn {
+  background-color: #474747;
+  color: #ffffff;
+}

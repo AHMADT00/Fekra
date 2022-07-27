@@ -1,0 +1,32 @@
+<div [id]="section.id" class="card animate__animated animate__fadeInUp">
+  <div class="image">
+    <img [src]="section.image" alt="" />
+  </div>
+  <div class="info">
+    <div class="card-header">
+      <div></div>
+      <h1>{{ section.name }}</h1>
+    </div>
+    <div class="content">
+      <div></div>
+      {{ section.description }}
+    </div>
+    <div class="readMoreButton">
+      <button (click)="expansion(section.id)">
+        <span>READ MORE</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="1vw"
+          height="1vw"
+          viewBox="0 0 13.34 24.457"
+        >
+          <path
+            id="XMLID_224_"
+            d="M24.131,86.443,13.014,75.326a1.112,1.112,0,0,0-1.572,0L.325,86.443A1.112,1.112,0,0,0,1.9,88.015L12.228,77.684,22.559,88.015a1.112,1.112,0,0,0,1.572-1.572Z"
+            transform="translate(88.34 0) rotate(90)"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>

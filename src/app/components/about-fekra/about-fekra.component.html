@@ -1,0 +1,13 @@
+<section class="about-fekra">
+  <div class="tabs">
+    <div *ngFor="let section of sections; index as index">
+      <app-about-fekra-tab [section]="section"></app-about-fekra-tab>
+      <hr *ngIf="sections.length - 1 != index" style="margin: 0px" />
+    </div>
+  </div>
+  <div class="cards">
+    <div *ngFor="let section of sections">
+      <app-about-fekra-card [section]="section"></app-about-fekra-card>
+    </div>
+  </div>
+</section>

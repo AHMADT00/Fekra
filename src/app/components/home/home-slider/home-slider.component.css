@@ -1,0 +1,88 @@
+.slider{
+    height: 48.96vw;
+    overflow: hidden;
+}
+.text{
+    display: flex;
+    position: absolute;
+    top: 13.6vw;
+    right: 6.23vw;
+    width: 20.365vw;
+    flex-direction: column;
+    text-align: center;
+}
+.text :nth-child(1){
+    color: #0854c2;
+    font:normal normal bold 5.208333vw/4vw  TheSansBold;
+    letter-spacing: 1.45vw;
+}
+.text :nth-child(2){
+    color: #069feb;
+    font: normal normal normal 1.5625vw/3.4vw TheSansPlain;
+    letter-spacing: 0.03vw;
+}
+.text :nth-child(3)::first-letter{
+  font-size: 1.602085vw;
+}
+.text :nth-child(3){
+    direction: var(--direction-text);
+    color: #707070;
+    font:normal normal normal 1.302085vw/1.8vw TheSansPlain;
+    text-align: justify; 
+    padding-bottom: 2vw;
+}
+.text > *{
+    width: 100%;
+}
+button {
+    text-align: center;
+    width: 12.188vw !important;
+    background: transparent linear-gradient(90deg, #36e1ff 0%,#069feb 100%) 0% 0% no-repeat;
+    font: normal normal normal 1.0417vw/0.939vw SegoeUI;
+    padding: 0.8334vw 0px;
+    border: none;
+    border-radius: 10vw;
+    color: white;
+    transition: all 0.2s ease-in-out,background 1ms ease-in-out;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+    display: inline-block;
+  cursor: pointer;
+  margin: 0px auto;
+  }
+  button:before {
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    right: 0;
+    width: 0;
+    height: 100%;
+    background-image: linear-gradient( to right, #069feb 0%, #0854c2 100% );
+    transition: all 0.3s ease-in-out;
+    border-radius: 10rem;
+    z-index: -1;
+    opacity: 1;
+  }
+  button:hover{
+    box-shadow: inset -140px 0 0 0 #0854c2;
+    color: white;
+    padding-right: 24px;
+    padding-left:8px;
+  }
+  button:hover:before {
+    width: 100%;
+    border-radius: 0;
+    opacity: 1;
+  }
+  button svg{
+    transform: translateX(3vw);
+    transition: transform 0.5s ease-in-out;
+    color: white;
+    z-index: 3;
+    position: absolute;
+    top: 0.8vw;
+  }
+ button:hover svg{
+  transform: translateX(1vw);
+}

@@ -1,0 +1,18 @@
+.tab{
+    width: 21.407vw;
+    height: 5vw;
+    display: flex;
+    flex-direction: var(--direction);
+    align-items: center;
+    cursor: pointer;
+}
+.tab img{
+    width: 2.084vw;
+    height: 2.084vw;
+    margin: 0.885415vw 1.5625vw;
+}
+.tab a{
+    text-transform: uppercase;
+    color: var(--p-color);
+    font: normal normal 300 1.145835vw/1.511vw TheSansArabic;
+}

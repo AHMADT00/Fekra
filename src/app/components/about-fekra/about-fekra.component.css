@@ -1,0 +1,21 @@
+.about-fekra{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: var(--direction);
+    padding: 1.5625vw 7.29165vw;
+    position: relative;
+}
+.tabs{
+    background: var(--bg-gray) 0% 0% no-repeat padding-box;
+    box-shadow: 0px 10px 10px #00000029;
+    height: fit-content;
+    max-height: 46vw;;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: sticky;
+    top: 8.9vw;
+}
+.cards{
+    padding: 1.5625vw 1.5625vw 0px;
+    background: var(--color-bg) 0% 0% no-repeat padding-box;
+}

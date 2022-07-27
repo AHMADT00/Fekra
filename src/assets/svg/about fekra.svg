@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0854c2"/>
+      <stop offset="1" stop-color="#069feb"/>
+    </linearGradient>
+  </defs>
+  <g id="about" transform="translate(-0.017 0.006)">
+    <path id="Path_1124" data-name="Path 1124" d="M20.015,39.994A20,20,0,1,1,26.733,1.152a1.54,1.54,0,1,1-1.039,2.9A16.9,16.9,0,1,0,36.785,17.9a1.55,1.55,0,0,1,3.079-.369A20,20,0,0,1,20.015,39.994Z" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+    <path id="Path_1125" data-name="Path 1125" d="M25.527,38.378A1.527,1.527,0,0,1,24,36.851V22.187a1.527,1.527,0,0,1,3.055,0V36.851A1.527,1.527,0,0,1,25.527,38.378Z" transform="translate(-5.513 -4.68)" fill="url(#linear-gradient)"/>
+    <circle id="Ellipse_79" data-name="Ellipse 79" cx="1.963" cy="1.963" r="1.963" transform="translate(18.052 10.113)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

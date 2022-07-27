@@ -1,0 +1,40 @@
+<div
+  class="circle"
+  [ngStyle]="{
+    'width.vw': diameter * 1.13513514,
+    'height.vw': diameter * 1.13513514,
+    'border-width.vw': diameter / 4,
+    'padding.vw': diameter / 14.08
+  }"
+>
+  <p-carousel
+    [autoplayInterval]="5000"
+    [circular]="true"
+    [showIndicators]="true"
+    [showNavigators]="false"
+    [value]="images"
+    [numVisible]="1"
+    [numScroll]="1"
+    [circular]="false"
+    (onPage)="check($event.page)"
+  >
+    <ng-template let-img pTemplate="item">
+      <div class="img-item">
+        <div class="img-item-content">
+          <div class="mb-3">
+            <img src="{{ img.path }}" class="img-image" />
+          </div>
+        </div>
+      </div>
+    </ng-template>
+  </p-carousel>
+  <div
+    [ngStyle]="{
+      'outline-width.vw': diameter / 14.08
+    }"
+    class="circle-handle"
+    circularSliderHandle
+    [diameter]="diameter"
+    [(angle)]="angle"
+  ></div>
+</div>

@@ -1,0 +1,129 @@
+<section class="header" [class]="dark_mode">
+  <div class="logo">
+    <img src="assets/svg/FEKRA_LOGO.svg" alt="Fekra Logo" />
+  </div>
+  <div class="tabs">
+    <div class="line"></div>
+    <div>
+      <a
+        #myIdentifier
+        class="tab"
+        routerLink="/"
+        (click)="toggleClass($event)"
+        >{{ "HOME" | translate }}</a
+      >
+    </div>
+    <div>
+      <a class="tab" routerLink="/aboutFekra" (click)="toggleClass($event)">{{
+        "ABOUT FEKRA" | translate
+      }}</a>
+    </div>
+    <div>
+      <a class="tab" routerLink="/judges" (click)="toggleClass($event)">{{
+        "JURY" | translate
+      }}</a>
+    </div>
+    <div>
+      <a class="tab" routerLink="/projects" (click)="toggleClass($event)">{{
+        "PROJECTS" | translate
+      }}</a>
+    </div>
+    <div>
+      <a class="tab" routerLink="/vote" (click)="toggleClass($event)">{{
+        "VOTE" | translate
+      }}</a>
+    </div>
+    <div>
+      <a class="tab" routerLink="/news" (click)="toggleClass($event)">{{
+        "NEWS" | translate
+      }}</a>
+    </div>
+  </div>
+  <div class="buttons">
+    <button [class]="btn">
+      APPLY NOW
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="0.9vw"
+        height="0.9vw"
+        viewBox="0 0 13.34 24.457"
+      >
+        <path
+          id="XMLID_224_"
+          d="M24.131,86.443,13.014,75.326a1.112,1.112,0,0,0-1.572,0L.325,86.443A1.112,1.112,0,0,0,1.9,88.015L12.228,77.684,22.559,88.015a1.112,1.112,0,0,0,1.572-1.572Z"
+          transform="translate(88.34 0) rotate(90)"
+          fill="#ffffff"
+        />
+      </svg>
+    </button>
+    <span
+      [class]="btn"
+      (click)="onToggle()"
+      *ngIf="darkMode$ | async; else dark"
+    >
+      <img
+        src="assets/svg/MODE_BUTTON_HOVER_DARK.svg"
+        alt="Mode Button  hover"
+      />
+      <img src="assets/svg/MODE_BUTTON_DARK.svg" alt="Mode Button" />
+    </span>
+    <ng-template #dark>
+      <span class="light" [class]="btn" (click)="onToggle()">
+        <img src="assets/svg/MODE_BUTTON.svg" alt="Mode Button" />
+        <img src="assets/svg/MODE_BUTTON_HOVER.svg" alt="Mode Button  hover" />
+      </span>
+    </ng-template>
+    <div *ngIf="darkMode$ | async; else dark_lang">
+      <span
+        [class]="btn"
+        (click)="switchLanguage('ar')"
+        *ngIf="Language == 'en'; else lang"
+      >
+        <img src="assets/svg/LANGUAGE_BUTTON_DARK.svg" alt="Language Button" />
+        <img
+          src="assets/svg/LANGUAGE_BUTTON_HOVER_ar.svg"
+          alt="Language Button  hover"
+        />
+      </span>
+      <ng-template #lang>
+        <span [class]="btn" (click)="switchLanguage('en')">
+          <img
+            src="assets/svg/LANGUAGE_BUTTON_DARK.svg"
+            alt="Language Button"
+          />
+          <img
+            src="assets/svg/LANGUAGE_BUTTON_HOVER_en.svg"
+            alt="Language Button hover"
+          />
+        </span>
+      </ng-template>
+    </div>
+    <ng-template #dark_lang>
+      <span
+        class="light"
+        [class]="btn"
+        (click)="switchLanguage('ar')"
+        *ngIf="Language == 'en'; else lang"
+      >
+        <img src="assets/svg/LANGUAGE_BUTTON.svg" alt="Language Button" />
+        <img
+          src="assets/svg/LANGUAGE_BUTTON_HOVER_ar.svg"
+          alt="Language Button  hover"
+        />
+      </span>
+      <ng-template #lang>
+        <span class="light" [class]="btn" (click)="switchLanguage('en')">
+          <img src="assets/svg/LANGUAGE_BUTTON.svg" alt="Language Button" />
+          <img
+            src="assets/svg/LANGUAGE_BUTTON_HOVER_en.svg"
+            alt="Language Button hover"
+          />
+        </span>
+      </ng-template>
+    </ng-template>
+    <span class="light">
+      <img src="assets/svg/USER-LOGIN.svg" alt="USER LOGIN" />
+      <img src="assets/svg/USER-LOGIN-hover.svg" alt="USER LOGIN hover" />
+    </span>
+  </div>
+</section>

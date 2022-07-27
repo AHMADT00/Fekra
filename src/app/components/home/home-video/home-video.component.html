@@ -1,0 +1,102 @@
+<section class="video-section">
+  <h1>FEKRA GALLERY</h1>
+  <h4>You can watch all the videos on our YouTube channel</h4>
+  <div class="video">
+    <vg-player (onPlayerReady)="invokePlaylist($event)">
+      <vg-overlay-play></vg-overlay-play>
+      <vg-buffering></vg-buffering>
+
+      <vg-scrub-bar>
+        <vg-scrub-bar-current-time></vg-scrub-bar-current-time>
+        <vg-scrub-bar-buffering-time></vg-scrub-bar-buffering-time>
+      </vg-scrub-bar>
+
+      <vg-controls>
+        <vg-play-pause
+          style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+        ></vg-play-pause>
+        <vg-playback-button
+          style="
+            width: 3.386vw;
+            height: 2.6045vw;
+            line-height: 2.6045vw;
+            font-size: 0.834vw;
+          "
+        ></vg-playback-button>
+
+        <vg-time-display
+          vgProperty="current"
+          vgFormat="mm:ss"
+          style="
+            width: 3.386vw;
+            height: 2.6045vw;
+            line-height: 2.6045vw;
+            font-size: 0.834vw;
+          "
+          >&nbsp;&nbsp;/</vg-time-display
+        >
+
+        <vg-time-display
+          vgProperty="total"
+          vgFormat="mm:ss"
+          style="
+            width: 2.6045vw;
+            height: 2.6045vw;
+            line-height: 2.6045vw;
+            font-size: 0.834vw;
+          "
+        ></vg-time-display>
+
+        <vg-mute
+          style="
+            margin-left: auto;
+            width: 2.6045vw;
+            height: 2.6045vw;
+            line-height: 2.6045vw;
+          "
+        ></vg-mute>
+        <vg-volume
+          style="width: 5.209vw; height: 2.6045vw; line-height: 2.6045vw"
+        ></vg-volume>
+
+        <vg-fullscreen
+          style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+        ></vg-fullscreen>
+      </vg-controls>
+
+      <video
+        #media
+        [vgMedia]="$any(media)"
+        [src]="currentVid.src"
+        preload="auto"
+        crossorigin
+      ></video>
+    </vg-player>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <div class="timeline-steps aos-init aos-animate" data-aos="fade-up">
+          <div
+            *ngFor="let video of videoIPlaylist; let i = index"
+            (click)="startPlayer(video, i)"
+            class="timeline-step"
+          >
+            <div
+              class="timeline-content"
+              data-toggle="popover"
+              data-trigger="hover"
+              data-placement="top"
+              title=""
+            >
+              <div
+                class="inner-circle"
+                [class.selected]="video === currentVid"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,52 @@
+.contact-us{
+    height: 5.886vw;
+    background: transparent linear-gradient(270deg,#069FEB 0%, #0854C2 100%) 0% 0% no-repeat padding-box;
+    display: flex;
+    justify-content: space-between;
+    padding: 3.1771vw 7.29165vw 2.65625vw;
+    flex-direction: var(--direction);
+}
+.download-app{
+    width: 17.969vw;
+    display: flex;
+    flex-direction: column;
+}
+.download-app h2{
+    font: normal normal bold 1.5625vw/1.5625vw TheSansArabic;
+    text-transform: uppercase;
+    letter-spacing: 0.105vw;
+    color: white;
+    margin: 0px 0px 1.3021vw;
+}
+.download-app div{
+    display: flex;
+    justify-content: space-between;
+}
+.download-app div >*{
+    width: 8.49vw;
+    height: 2.5525vw;
+    transition: transform 200ms ease-in-out;
+    cursor: pointer;
+}
+.download-app div >*:hover{
+    transform: scale(1.111);
+}
+.contact{
+    display: flex;
+    flex-wrap: wrap;
+    width: 26.563vw;
+    flex-direction: row;
+    justify-content: flex-end;
+    direction: var(--direction-text);
+}
+.contact span{
+    color: white;
+    font: normal normal 300 1.5625vw/3.125vw TheSansArabic;
+}
+.contact :nth-child(2){
+    letter-spacing: 0.125vw;
+}
+.social{
+    display: flex;
+    align-items: center;
+}

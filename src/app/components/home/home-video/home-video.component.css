@@ -1,0 +1,92 @@
+.video-section {
+  height: 48.96vw;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.video-section h1 {
+  font: normal normal bold 1.82292vw/2.344vw TheSansArabicBold;
+  text-transform: uppercase;
+  letter-spacing: 0.521vw;
+  color: var(--p-color);
+  margin-top: 2.5vw;
+}
+.video-section h4 {
+  font: normal normal normal 1.82292vw/2.344vw TheSansArabic;
+  letter-spacing: 0.25vw;
+  color: var(--p-color);
+  margin-top: 0.2vw;
+  margin-bottom: 2.85415vw;
+}
+.video {
+  padding: 0.834vw 0.834vw 0.938vw;
+  background: transparent linear-gradient(270deg, #069feb 0%, #0854c2 100%) 0%
+    0% no-repeat padding-box;
+  width: 57.917vw;
+  margin: 0px auto;
+  height: 32.6042vw;
+  min-height: 32.6042vw;
+}
+
+.timeline-steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  cursor: pointer;
+  margin-top: 1.5vw;
+}
+
+.timeline-steps .timeline-step {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 0px 0.217vw;
+}
+
+.timeline-steps .timeline-content {
+  width: auto;
+  text-align: center;
+}
+
+.timeline-steps .timeline-content .inner-circle {
+  border-radius: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #707070;
+  background-color: white;
+  cursor: pointer;
+  padding: 0.353vw;
+}
+.selected {
+  background-color: #069feb !important;
+}
+:host::ng-deep [class*=" vg-icon-"],
+:host::ng-deep [class^="vg-icon-"] {
+  width: 1.25vw;
+  font-size: 1.386vw;
+}
+:host::ng-deep vg-volume .volumeKnob {
+  width: 0.782vw;
+  height: 0.782vw;
+}
+:host::ng-deep vg-volume .volumeValue {
+  height: 0.261vw;
+}
+:host::ng-deep vg-controls {
+  height: 2.6045vw;
+}
+:host::ng-deep vg-scrub-bar {
+  height: 0.261vw;
+  bottom: 2.6045vw;
+}
+:host::ng-deep vg-scrub-bar-current-time,
+:host::ng-deep vg-scrub-bar-buffering-time {
+  height: 0.261vw;
+}
+:host::ng-deep vg-volume .volumeBackground {
+  height: 0.261vw;
+}
