@@ -1,26 +1,40 @@
-.social-media{
-    display: flex;
-    width: 12.3959vw;
-    justify-content: space-between;
-    align-items: center;
-    flex-direction: var(--direction);
+.social-media {
+  display: flex;
+  width: 12.3959vw;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: var(--direction);
 }
-.social-media svg{
-    cursor: pointer;
-    transition: transform 300ms ease-in-out;
+.social-media svg {
+  cursor: pointer;
+  transition: transform 300ms ease-in-out;
 }
-.social-media svg:hover{
-    transform: scale(1.1396);
-}
-svg:hover #instagram,
-svg:hover #whatasapp,
-svg:hover #telegram-1,
-svg #facebook{
-    transition: fill 300ms ease-in-out;
+.social-media svg:hover {
+  transform: scale(1.1396);
 }
 svg:hover #instagram,
-svg:hover #whatasapp,
+svg:hover #Path_1166,
 svg:hover #telegram-1,
-svg:hover #facebook{
-    fill: #0854c2;
+svg #facebook {
+  transition: all 300ms ease-in-out;
+}
+svg:hover #instagram,
+svg:hover #Path_1166,
+svg:hover #telegram-1,
+svg:hover #facebook {
+  fill: #0854c2;
+}
+svg:hover #Path_1166 {
+  stroke: #0854c2;
+}
+.social-media-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.social-media-text {
+  color: white;
+  font: normal normal bold 1.5625vw/1.511vw TheSansArabic;
+  letter-spacing: 0.18845vw;
+  margin-bottom: 0.885415vw;
 }

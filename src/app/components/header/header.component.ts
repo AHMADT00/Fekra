@@ -2,6 +2,7 @@ import { TranslateService } from '@ngx-translate/core';
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import { DarkModeService } from 'angular-dark-mode';
 import { Observable } from 'rxjs';
+import { NavigationEnd, Router } from '@angular/router';
 
 @Component({
   selector: 'app-header',
@@ -9,6 +10,10 @@ import { Observable } from 'rxjs';
   styleUrls: ['./header.component.css'],
 })
 export class HeaderComponent implements OnInit, AfterViewInit {
+  Auth = {
+    email: 'Email',
+    password: 'Password',
+  };
   x = 'unset';
   btn!: string;
   dark_mode!: string;
@@ -17,12 +22,39 @@ export class HeaderComponent implements OnInit, AfterViewInit {
   Language = 'en';
   isOpen = true;
   tab: any;
+  firstTime = true;
+  display: boolean = false;
+
   constructor(
     public translate: TranslateService,
-    private darkModeService: DarkModeService
+    private darkModeService: DarkModeService,
+    private router: Router
   ) {
     translate.addLangs(['en', 'ar']);
     translate.setDefaultLang('en');
+    router.events.subscribe((val) => {
+      if (val instanceof NavigationEnd) {
+        let selected = document.querySelector('.selected');
+        if (selected?.classList.contains('selected')) {
+          selected.classList.remove('selected');
+        }
+        let tabs = document.querySelectorAll('.tab');
+        tabs.forEach((tab, index) => {
+          let routerLink = tab.getAttribute('routerLink')
+            ? tab.getAttribute('routerLink')?.toString()
+            : '';
+          if (window.location.href.includes(routerLink ? routerLink : '')) {
+            tab.classList.add('selected');
+          }
+          if (index === tabs.length - 1 && this.firstTime) {
+            this.moveLine(1000);
+            this.firstTime = false;
+          } else if (index === tabs.length - 1) {
+            this.moveLine(0);
+          }
+        });
+      }
+    });
   }
   switchLanguage(lang: string) {
     if (lang == 'en') {
@@ -62,54 +94,57 @@ export class HeaderComponent implements OnInit, AfterViewInit {
     }
     this.translate.use(lang);
     this.Language = lang;
-    this.moveLine();
+    this.moveLine(50);
   }
-  toggleClass(event: any) {
-    this.moveLine();
-    let tabs = document.querySelectorAll('.tab');
-    tabs.forEach((tab) => {
-      if (tab.classList.contains('selected')) {
-        tab.classList.remove('selected');
-      }
-    });
-    event.target.classList.add('selected');
-  }
-  moveLine() {
+  // toggleClass(event: any) {
+  //   this.moveLine(0);
+  //   let tabs = document.querySelectorAll('.tab');
+  //   tabs.forEach((tab) => {
+  //     if (tab.classList.contains('selected')) {
+  //       tab.classList.remove('selected');
+  //     }
+  //   });
+  //   event.classList.add('selected');
+  // }
+  moveLine(time: number) {
     setTimeout(() => {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: 'smooth',
+      });
       let selected = document.querySelector('.selected') as HTMLElement;
-      (document.querySelector('.line') as HTMLElement).style.setProperty(
-        'width',
-        selected.clientWidth + 'px'
-      );
-      (document.querySelector('.line') as HTMLElement).style.setProperty(
-        'left',
-        selected.offsetLeft + 'px'
-      );
-    }, 0);
+      if (selected) {
+        (document.querySelector('.line') as HTMLElement).style.setProperty(
+          'width',
+          selected.clientWidth + 'px'
+        );
+        (document.querySelector('.line') as HTMLElement).style.setProperty(
+          'left',
+          selected.offsetLeft + 'px'
+        );
+      } else {
+        (document.querySelector('.line') as HTMLElement).style.setProperty(
+          'width',
+          '0px'
+        );
+      }
+    }, time);
   }
   ngAfterViewInit(): void {}
-
   ngOnInit(): void {
-    setTimeout(() => {
-      let selected = document.querySelector('.selected') as HTMLElement;
-      (document.querySelector('.line') as HTMLElement).style.setProperty(
-        'width',
-        selected.clientWidth + 'px'
-      );
-      (document.querySelector('.line') as HTMLElement).style.setProperty(
-        'left',
-        selected.offsetLeft + 'px'
-      );
-    }, 1000);
-    let tabs = document.querySelectorAll('.tab');
-    tabs.forEach((tab) => {
-      if (
-        window.location.href ==
-        document.location.origin + tab.getAttribute('routerLink')
-      ) {
-        tab.classList.add('selected');
-      }
-    });
+    // let tabs = document.querySelectorAll('.tab');
+    // tabs.forEach((tab, index) => {
+    //   let routerLink = tab.getAttribute('routerLink')
+    //     ? tab.getAttribute('routerLink')?.toString()
+    //     : '';
+    //   if (window.location.href.includes(routerLink ? routerLink : '')) {
+    //     tab.classList.add('selected');
+    //   }
+    //   if (index === tabs.length - 1) {
+    //     this.moveLine(1000);
+    //   }
+    // });
     this.darkMode$.subscribe((x) => (this.darkMode = x));
     if (this.darkMode == true) {
       this.dark_mode = 'dark_mode';
@@ -210,5 +245,8 @@ export class HeaderComponent implements OnInit, AfterViewInit {
         'assets/images/designed by digidia BLACK.png'
       );
     }
+  }
+  goToRegister() {
+    this.router.navigate(['register']);
   }
 }

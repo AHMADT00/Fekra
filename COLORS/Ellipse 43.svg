@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63" height="63" viewBox="0 0 63 63">
-  <defs>
-    <linearGradient id="linear-gradient" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
-      <stop offset="0" stop-color="#069feb"/>
-      <stop offset="1" stop-color="#36e1ff"/>
-    </linearGradient>
-  </defs>
-  <circle id="Ellipse_43" data-name="Ellipse 43" cx="31.5" cy="31.5" r="31.5" fill="url(#linear-gradient)"/>
-</svg>

@@ -1,1 +1,287 @@
-<p>news works!</p>
+<section class="news">
+  <video autoplay muted loop class="Fekra_Video">
+    <source
+      src="assets/videos/abstract network technology background.mp4"
+      type="video/mp4"
+    />
+  </video>
+  <img src="assets/svg/FEKRA_LOGO.svg" alt="Fekra Logo" />
+  <div class="text"><span>FEKRA&nbsp;</span>YOUR DREAM IS YOUR RIGHT</div>
+  <div class="buttons">
+    <div #newspaper class="news-button" (click)="show(newspaper)">
+      <img
+        src="assets/svg/newspaper icon.svg"
+        style="width: 3.151vw; height: 2.891vw"
+        alt=""
+      />
+      <p>NEWS</p>
+    </div>
+    <div #image_gallery class="news-button" (click)="show(image_gallery)">
+      <img
+        src="assets/svg/image-gallery icon.svg"
+        style="width: 3.16vw; height: 2.962vw"
+        alt=""
+      />
+      <p>GALLERY</p>
+    </div>
+    <div #video_gallery class="news-button" (click)="show(video_gallery)">
+      <img
+        src="assets/svg/video-gallery icon.svg"
+        style="width: 3.146vw; height: 2.949vw"
+        alt=""
+      />
+      <p>VIDEO</p>
+    </div>
+    <div #watch class="news-button" (click)="show(watch)">
+      <img
+        src="assets/svg/watch icon.svg"
+        style="width: 3.146vw; height: 2.163vw"
+        alt=""
+      />
+      <p>WATCH</p>
+    </div>
+  </div>
+</section>
+<section #newspaper_tab class="newspaper_tab" *ngIf="tab == 0">
+  <h1>NEWS TITLE</h1>
+  <div class="tab-first-text">
+    {{ first_text }}
+  </div>
+  <div class="tab-slider">
+    <app-news-slider></app-news-slider>
+  </div>
+  <div *ngIf="last_text" class="tab-last-text">
+    {{ last_text }}
+  </div>
+</section>
+<section #image_gallery_tab class="image_gallery_tab" *ngIf="tab == 1">
+  <div class="image-describe">
+    <h1>IMAGE TITLE</h1>
+    <p>IMAGE DESCRIBE</p>
+    <img src="assets/images/slide_5.png" alt="" />
+  </div>
+  <div class="tab-slider">
+    <app-images-slider></app-images-slider>
+  </div>
+</section>
+<section #video_gallery_tab class="video_gallery_tab" *ngIf="tab == 2">
+  <div class="tab-video">
+    <div class="text">
+      <div class="video-title">{{ currentVid.name }}</div>
+      <div class="episode">{{ currentVid.descrption }}</div>
+    </div>
+    <div class="video">
+      <!-- <vg-player>
+        <vg-overlay-play></vg-overlay-play>
+        <vg-buffering></vg-buffering>
+
+        <vg-scrub-bar>
+          <vg-scrub-bar-current-time></vg-scrub-bar-current-time>
+          <vg-scrub-bar-buffering-time></vg-scrub-bar-buffering-time>
+        </vg-scrub-bar>
+
+        <vg-controls>
+          <vg-play-pause
+            style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-play-pause>
+          <vg-playback-button
+            style="
+              width: 3.386vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+          ></vg-playback-button>
+
+          <vg-time-display
+            vgProperty="current"
+            vgFormat="mm:ss"
+            style="
+              width: 3.386vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+            >&nbsp;&nbsp;/</vg-time-display
+          >
+
+          <vg-time-display
+            vgProperty="total"
+            vgFormat="mm:ss"
+            style="
+              width: 2.6045vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+          ></vg-time-display>
+
+          <vg-mute
+            style="
+              margin-left: auto;
+              width: 2.6045vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+            "
+          ></vg-mute>
+          <vg-volume
+            style="width: 5.209vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-volume>
+
+          <vg-fullscreen
+            style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-fullscreen>
+        </vg-controls>
+
+        <video
+          #media
+          [vgMedia]="$any(media)"
+          [src]="currentVid.src"
+          preload="auto"
+          crossorigin
+        ></video>
+      </vg-player> -->
+      <video [src]="currentVid.src" controls width="100%" height="100%"></video>
+    </div>
+  </div>
+  <div class="tab-video-slider">
+    <app-videos-slider
+      [videos]="videoIPlaylist"
+      (eventFromChild)="startPlayer($event, $event.id)"
+    ></app-videos-slider>
+  </div>
+  <div class="youtube-watch">
+    <div>For watching the full episodes please visit our YouTube channel</div>
+    <button>
+      <img src="../../../assets/svg/YouTube_Logo_2017.svg" alt="" />
+      <div class="arrow-youtube">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="1.3vw"
+          height="1.3vw"
+          transform="translate(1 0)"
+          viewBox="0 0 13.34 24.457"
+        >
+          <path
+            id="XMLID_224_"
+            d="M24.131,86.443,13.014,75.326a1.112,1.112,0,0,0-1.572,0L.325,86.443A1.112,1.112,0,0,0,1.9,88.015L12.228,77.684,22.559,88.015a1.112,1.112,0,0,0,1.572-1.572Z"
+            transform="translate(88.34 0) rotate(90)"
+          />
+        </svg>
+      </div>
+    </button>
+  </div>
+</section>
+<section #watch_tab class="video_gallery_tab watch_tab" *ngIf="tab == 3">
+  <div class="tab-watch-video">
+    <div class="text">
+      <div class="video-title">{{ onlineVideo.name }}</div>
+      <div class="episode">{{ onlineVideo.descrption }}</div>
+    </div>
+    <div class="video">
+      <!-- <vg-player>
+        <vg-overlay-play></vg-overlay-play>
+        <vg-buffering></vg-buffering>
+
+        <vg-scrub-bar>
+          <vg-scrub-bar-current-time></vg-scrub-bar-current-time>
+          <vg-scrub-bar-buffering-time></vg-scrub-bar-buffering-time>
+        </vg-scrub-bar>
+
+        <vg-controls>
+          <vg-play-pause
+            style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-play-pause>
+          <vg-playback-button
+            style="
+              width: 3.386vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+          ></vg-playback-button>
+
+          <vg-time-display
+            vgProperty="current"
+            vgFormat="mm:ss"
+            style="
+              width: 3.386vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+            >&nbsp;&nbsp;/</vg-time-display
+          >
+
+          <vg-time-display
+            vgProperty="total"
+            vgFormat="mm:ss"
+            style="
+              width: 2.6045vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+              font-size: 0.834vw;
+            "
+          ></vg-time-display>
+
+          <vg-mute
+            style="
+              margin-left: auto;
+              width: 2.6045vw;
+              height: 2.6045vw;
+              line-height: 2.6045vw;
+            "
+          ></vg-mute>
+          <vg-volume
+            style="width: 5.209vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-volume>
+
+          <vg-fullscreen
+            style="width: 2.6045vw; height: 2.6045vw; line-height: 2.6045vw"
+          ></vg-fullscreen>
+        </vg-controls>
+
+        <video
+          #media
+          [vgMedia]="$any(media)"
+          [src]="currentVid.src"
+          preload="auto"
+          crossorigin
+        ></video>
+      </vg-player> -->
+      <video
+        [src]="onlineVideo.src"
+        controls
+        width="100%"
+        height="100%"
+      ></video>
+    </div>
+    <div class="text-channels">
+      Channels broadcasting&nbsp;<span>FEKRA</span>
+    </div>
+  </div>
+  <div class="tab-watch-slider">
+    <app-watch-slider></app-watch-slider>
+  </div>
+  <div class="youtube-watch" style="padding: 7.709vw 0 2.65625vw">
+    <div>For watching the full episodes please visit our YouTube channel</div>
+    <button>
+      <img src="../../../assets/svg/YouTube_Logo_2017.svg" alt="" />
+      <div class="arrow-youtube">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="1.3vw"
+          height="1.3vw"
+          transform="translate(1 0)"
+          viewBox="0 0 13.34 24.457"
+        >
+          <path
+            id="XMLID_224_"
+            d="M24.131,86.443,13.014,75.326a1.112,1.112,0,0,0-1.572,0L.325,86.443A1.112,1.112,0,0,0,1.9,88.015L12.228,77.684,22.559,88.015a1.112,1.112,0,0,0,1.572-1.572Z"
+            transform="translate(88.34 0) rotate(90)"
+          />
+        </svg>
+      </div>
+    </button>
+  </div>
+</section>

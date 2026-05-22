@@ -1,5 +1,5 @@
-import { style } from '@angular/animations';
-import { AfterViewInit, Component, HostListener, OnInit } from '@angular/core';
+import { HttpClient, HttpClientModule } from '@angular/common/http';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-home-slider',
@@ -7,8 +7,6 @@ import { AfterViewInit, Component, HostListener, OnInit } from '@angular/core';
   styleUrls: ['./home-slider.component.css'],
 })
 export class HomeSliderComponent implements OnInit, AfterViewInit {
-  diameter = 25.9;
-  angle: number = 0;
   background: string = '';
   constructor() {}
   ngAfterViewInit(): void {}

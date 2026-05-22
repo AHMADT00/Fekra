@@ -1,4 +1,3 @@
-import { RouterModule } from '@angular/router';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
@@ -31,7 +30,15 @@ import { VoteComponent } from './components/vote/vote.component';
 import { NewsComponent } from './components/news/news.component';
 import { AboutFekraCardComponent } from './components/about-fekra/about-fekra-card/about-fekra-card.component';
 import { AboutFekraTabComponent } from './components/about-fekra/about-fekra-tab/about-fekra-tab.component';
-
+import { JuryInfoComponent } from './components/judges/jury-info/jury-info.component';
+import { ProjectInfoComponent } from './components/projects/project-info/project-info.component';
+import { ProjectsSliderComponent } from './components/projects/projects-slider/projects-slider.component';
+import { NewsSliderComponent } from './components/news/news-slider/news-slider.component';
+import { ImagesSliderComponent } from './components/news/images-slider/images-slider.component';
+import { VideosSliderComponent } from './components/news/videos-slider/videos-slider.component';
+import { WatchSliderComponent } from './components/news/watch-slider/watch-slider.component';
+import { RegisterComponent } from './components/register/register.component';
+import { DialogModule } from 'primeng/dialog';
 @NgModule({
   declarations: [
     AppComponent,
@@ -50,6 +57,14 @@ import { AboutFekraTabComponent } from './components/about-fekra/about-fekra-tab
     NewsComponent,
     AboutFekraCardComponent,
     AboutFekraTabComponent,
+    JuryInfoComponent,
+    ProjectInfoComponent,
+    ProjectsSliderComponent,
+    NewsSliderComponent,
+    ImagesSliderComponent,
+    VideosSliderComponent,
+    WatchSliderComponent,
+    RegisterComponent,
   ],
   imports: [
     BrowserModule,
@@ -58,14 +73,6 @@ import { AboutFekraTabComponent } from './components/about-fekra/about-fekra-tab
     FormsModule,
     CircularSliderModule,
     HttpClientModule,
-    RouterModule.forRoot([
-      { path: '', component: HomeComponent },
-      { path: 'aboutFekra', component: AboutFekraComponent },
-      { path: 'judges', component: JudgesComponent },
-      { path: 'projects', component: ProjectsComponent },
-      { path: 'vote', component: VoteComponent },
-      { path: 'news', component: NewsComponent },
-    ]),
     TranslateModule.forRoot({
       loader: {
         provide: TranslateLoader,
@@ -79,6 +86,7 @@ import { AboutFekraTabComponent } from './components/about-fekra/about-fekra-tab
     VgOverlayPlayModule,
     StepsModule,
     CarouselModule,
+    DialogModule,
   ],
   providers: [],
   bootstrap: [AppComponent],

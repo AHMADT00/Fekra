@@ -2,8 +2,7 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
-import { CircularSliderComponent } from './components/slider/circular-slider/circular-slider.component';
-import { CircularSliderHandleDirective } from './directives/handle/circular-slider-handle.directive';
+import { CircularSliderComponent } from './circular-slider/circular-slider.component';
 import { CarouselModule } from 'primeng/carousel';
 import { ButtonModule } from 'primeng/button';
 import { ToastModule } from 'primeng/toast';
@@ -15,7 +14,7 @@ import { ToastModule } from 'primeng/toast';
     ButtonModule,
     ToastModule,
   ],
-  declarations: [CircularSliderComponent, CircularSliderHandleDirective],
-  exports: [CircularSliderComponent, CircularSliderHandleDirective],
+  declarations: [CircularSliderComponent],
+  exports: [CircularSliderComponent],
 })
 export class CircularSliderModule {}

@@ -1,0 +1,43 @@
+.vote {
+  width: auto;
+  height: 39.896vw;
+  display: flex;
+  justify-content: flex-end;
+  padding: 4.53125vw 7.292vw;
+  background-image: url("../../../assets/images/VOTE.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.download-app {
+  width: 19.011vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.download-app h2 {
+  font: normal normal bold 1.82vw/1.5625vw TheSansPlain;
+  text-transform: uppercase;
+  letter-spacing: 0.105vw;
+  color: white;
+  margin: 0px 0px 2.03125vw;
+}
+.download-app p {
+  font: normal normal normal 1.18vw/1.5625vw TheSansPlain;
+  text-transform: uppercase;
+  letter-spacing: 0.105vw;
+  color: white;
+  margin: 0px 0px 1.3021vw;
+}
+.download-app div {
+  display: flex;
+  justify-content: space-between;
+}
+.download-app div > * {
+  width: 8.49vw;
+  height: 2.5525vw;
+  transition: transform 200ms ease-in-out;
+  cursor: pointer;
+}
+.download-app div > *:hover {
+  transform: scale(1.111);
+}

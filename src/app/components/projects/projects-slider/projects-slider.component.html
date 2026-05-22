@@ -1,0 +1,32 @@
+<section class="projects-slider">
+  <h1>FEKRA PROJECTS</h1>
+  <p-carousel
+    [value]="projects"
+    [numVisible]="5"
+    [numScroll]="1"
+    [responsiveOptions]="responsiveOptions"
+    [showIndicators]="false"
+  >
+    <ng-template let-project pTemplate="item">
+      <div class="projects-card" (click)="showProjectInfo(project.id)">
+        <div class="images">
+          <div
+            class="image"
+            [ngStyle]="{
+              'border-color': project.color
+            }"
+          ></div>
+          <img [src]="project.img_path" alt="" />
+        </div>
+        <div class="info">
+          <h2>{{ project.name }}</h2>
+          <div class="country">
+            <img [src]="project.country_flag" alt="" />
+            <div>{{ project.country }}</div>
+          </div>
+          <p>{{ project.descrption | slice: 0:80 }}...</p>
+        </div>
+      </div>
+    </ng-template>
+  </p-carousel>
+</section>

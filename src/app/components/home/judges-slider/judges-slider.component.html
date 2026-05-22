@@ -2,22 +2,20 @@
   <h1>JURIES</h1>
   <p-carousel
     [value]="judges"
-    [numVisible]="4"
+    [numVisible]="5"
     [numScroll]="1"
     [responsiveOptions]="responsiveOptions"
     [showIndicators]="false"
   >
     <ng-template let-judge pTemplate="item">
-      <div class="judges-card">
+      <div class="judges-card" (click)="showJurieInfo(judge.id)">
         <div class="images">
           <div class="image"></div>
           <img [src]="judge.img_path" alt="" />
         </div>
         <div class="info">
           <h2>{{ judge.name }}</h2>
-          <p>
-            {{ judge.descrption }}
-          </p>
+          <p>{{ judge.descrption | slice: 0:80 }}...</p>
         </div>
       </div>
     </ng-template>

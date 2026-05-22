@@ -5,42 +5,30 @@
   <div class="tabs">
     <div class="line"></div>
     <div>
-      <a
-        #myIdentifier
-        class="tab"
-        routerLink="/"
-        (click)="toggleClass($event)"
-        >{{ "HOME" | translate }}</a
-      >
+      <a #myIdentifier class="tab" routerLink="/home">{{
+        "HOME" | translate
+      }}</a>
     </div>
     <div>
-      <a class="tab" routerLink="/aboutFekra" (click)="toggleClass($event)">{{
+      <a class="tab" routerLink="/aboutFekra">{{
         "ABOUT FEKRA" | translate
       }}</a>
     </div>
     <div>
-      <a class="tab" routerLink="/judges" (click)="toggleClass($event)">{{
-        "JURY" | translate
-      }}</a>
+      <a class="tab" routerLink="/jury">{{ "JURY" | translate }}</a>
     </div>
     <div>
-      <a class="tab" routerLink="/projects" (click)="toggleClass($event)">{{
-        "PROJECTS" | translate
-      }}</a>
+      <a class="tab" routerLink="/projects">{{ "PROJECTS" | translate }}</a>
     </div>
     <div>
-      <a class="tab" routerLink="/vote" (click)="toggleClass($event)">{{
-        "VOTE" | translate
-      }}</a>
+      <a class="tab" routerLink="/vote">{{ "VOTE" | translate }}</a>
     </div>
     <div>
-      <a class="tab" routerLink="/news" (click)="toggleClass($event)">{{
-        "NEWS" | translate
-      }}</a>
+      <a class="tab" routerLink="/news">{{ "NEWS" | translate }}</a>
     </div>
   </div>
   <div class="buttons">
-    <button [class]="btn">
+    <button [class]="btn" (click)="goToRegister()">
       APPLY NOW
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -121,9 +109,53 @@
         </span>
       </ng-template>
     </ng-template>
-    <span class="light">
-      <img src="assets/svg/USER-LOGIN.svg" alt="USER LOGIN" />
+    <span
+      (mouseenter)="this.display = true"
+      [class]="btn"
+      *ngIf="darkMode$ | async; else dark_LOGIN"
+    >
+      <img src="assets/svg/USER-LOGIN-DARK.svg" alt="USER LOGIN" />
       <img src="assets/svg/USER-LOGIN-hover.svg" alt="USER LOGIN hover" />
     </span>
+    <ng-template #dark_LOGIN>
+      <span (mouseenter)="this.display = true" class="light" [class]="btn">
+        <img src="assets/svg/USER-LOGIN.svg" alt="USER LOGIN" />
+        <img src="assets/svg/USER-LOGIN-hover.svg" alt="USER LOGIN hover" />
+      </span>
+    </ng-template>
   </div>
+  <p-dialog
+    (mouseleave)="display = false"
+    [closable]="false"
+    [(visible)]="display"
+  >
+    <div class="logIn-container">
+      <div class="dialog-header">
+        <h2>LOGIN</h2>
+      </div>
+      <input type="text" [placeholder]="Auth.email" />
+      <input type="text" [placeholder]="Auth.password" />
+      <button>
+        LOGIN
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="0.9vw"
+          height="0.9vw"
+          viewBox="0 0 13.34 24.457"
+        >
+          <path
+            id="XMLID_224_"
+            d="M24.131,86.443,13.014,75.326a1.112,1.112,0,0,0-1.572,0L.325,86.443A1.112,1.112,0,0,0,1.9,88.015L12.228,77.684,22.559,88.015a1.112,1.112,0,0,0,1.572-1.572Z"
+            transform="translate(88.34 0) rotate(90)"
+            fill="#ffffff"
+          />
+        </svg>
+      </button>
+      <a href="">Forgot Your Password ?</a>
+      <hr />
+      <div class="apply-now">
+        Don't have an account? <span (click)="goToRegister()">APPLY NOW</span>
+      </div>
+    </div>
+  </p-dialog>
 </section>

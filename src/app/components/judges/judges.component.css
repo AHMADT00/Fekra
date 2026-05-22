@@ -1,1 +1,84 @@
-
+.juries {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.125vw 6.40625vw 0.3078vw;
+}
+.juries > h1 {
+  font: normal normal bold 1.822915vw/2.344vw TheSansArabicBold;
+  letter-spacing: 0.547vw;
+  color: var(--p-color);
+  text-align: center;
+  text-transform: capitalize;
+  margin: 0 0 1.30209vw;
+}
+.juries > p {
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  letter-spacing: 0.1555vw;
+  color: var(--p-color);
+  text-align: center;
+  margin: 0;
+  margin-bottom: 5.73385vw;
+}
+.images {
+  position: relative;
+  border-radius: 100%;
+  transition: all 300ms ease-in-out;
+}
+.cards {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  flex-direction: var(--direction);
+}
+.judges-card {
+  cursor: pointer;
+  display: flex;
+  width: 15.281vw;
+  height: 27.852vw;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin: 0px 1.0791vw 5.4297vw;
+}
+.judges-card:hover .images {
+  transform: scale(1.02758);
+}
+.judges-card:hover .images .image {
+  transform: rotate(-180deg);
+}
+.image {
+  border: 2.1935vw solid transparent;
+  background: linear-gradient(var(--color-bg), var(--color-bg)) padding-box,
+    linear-gradient(271deg, #069feb 0%, #0854c2 100%) border-box;
+  border-radius: 100%;
+  width: 10.8955vw;
+  height: 10.8955vw;
+  transition: all 300ms ease-in-out;
+}
+.images img {
+  /* width: 21vw;
+      position: absolute;
+      bottom: -2.19vw;
+      left: -3.8vw; */
+  width: 17vw;
+  position: absolute;
+  bottom: 0.45vw;
+  left: -0.8vw;
+}
+.info {
+  padding: 0px 0.948vw;
+  margin-top: 1.3177vw;
+}
+.info h2 {
+  text-align: center;
+  color: var(--p-color);
+  font: normal normal bold 1.82292vw/2.6045vw SegoeUIBold;
+  text-transform: uppercase;
+  margin: 0px;
+}
+.info p {
+  text-align: var(--text-align);
+  color: var(--p-color);
+  font: normal normal normal 1.041665vw/1.3025vw SegoeUI;
+  margin: 0px;
+}

@@ -1,0 +1,102 @@
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6.5104vw 6.40625vw 0.948vw;
+}
+.projects > h1 {
+  font: normal normal bold 1.822915vw/2.344vw TheSansArabicBold;
+  letter-spacing: 0.547vw;
+  color: var(--p-color);
+  text-align: center;
+  text-transform: capitalize;
+  margin: 0 0 1.30209vw;
+}
+.projects > p {
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  letter-spacing: 0.1555vw;
+  color: var(--p-color);
+  text-align: center;
+  margin: 0;
+  margin-bottom: 6.5625vw;
+}
+.images {
+  position: relative;
+  border-radius: 100%;
+  transition: all 300ms ease-in-out;
+}
+.cards {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  flex-direction: var(--direction);
+}
+.project-card {
+  cursor: pointer;
+  display: flex;
+  width: 15.281vw;
+  /* height: 27.852vw; */
+  flex-direction: column;
+  justify-content: flex-end;
+  margin: 0px 1.0791vw 8.98vw;
+}
+.project-card:hover .images {
+  transform: scale(1.02758);
+}
+.project-card:hover .images .image {
+  transform: rotate(-180deg);
+}
+.image {
+  border: 2.1935vw solid transparent;
+  /* background: linear-gradient(var(--color-bg), var(--color-bg)) padding-box,
+    linear-gradient(271deg, #069feb 0%, #0854c2 100%) border-box; */
+  border-radius: 100%;
+  width: 10.8955vw;
+  height: 10.8955vw;
+  transition: all 300ms ease-in-out;
+}
+.images img {
+  width: 65%;
+  aspect-ratio: 1/1;
+  position: absolute;
+  bottom: 2.65vw;
+  right: 0;
+  border-radius: 100%;
+  left: 2.68vw;
+}
+.info {
+  /* padding: 0px 0.948vw; */
+  margin-top: 1.3615vw;
+}
+.info h2 {
+  text-align: center;
+  color: var(--p-color);
+  font: normal normal bold 1.458335vw/2.6045vw SegoeUIBold;
+  text-transform: uppercase;
+  margin: 0px;
+}
+.info p {
+  text-align: var(--text-align);
+  color: var(--p-color);
+  font: normal normal normal 1.041665vw/1.3025vw SegoeUI;
+  margin: 0px;
+}
+.country {
+  display: flex;
+  flex-direction: var(--direction);
+  align-items: center;
+  margin: 0.185vw 0 0.422vw;
+}
+.country img {
+  width: 1.667vw;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+}
+.country div {
+  text-align: var(--text-align);
+  color: var(--p-color);
+  font: normal normal normal 1.25vw/1.3025vw SegoeUI;
+  opacity: 0.5;
+  margin: 0 0.4166665vw;
+  text-transform: uppercase;
+}

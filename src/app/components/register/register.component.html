@@ -1,0 +1,335 @@
+<section class="register-container animate__animated animate__fadeIn">
+  <div class="register" [class]="moveRegInfo">
+    <div class="reg-info">
+      <h2 [class]="showLoginText">LOGIN TO FEKRA</h2>
+      <img
+        [class]="translate_logo"
+        src="assets/svg/fikra logo final white.svg"
+        alt=""
+      />
+      <p>YOUR DREAM IS YOUR RIGHT</p>
+      <div class="login-form" [class]="translate_login_form">
+        <div class="login-group">
+          <label for="login_e-mail">E-mail</label>
+          <input type="text" id="login_e-mail" />
+        </div>
+        <div class="login-group">
+          <label for="login_password">Password</label>
+          <input type="text" id="login_password" />
+        </div>
+        <a href="">Forgot Your Password ?</a>
+        <div class="APPLY-NOW">
+          Don't have an account?
+          <span
+            (click)="
+              hideLogForm = '';
+              moveRegInfo = '';
+              translate_login_form = '';
+              translate_logo = '';
+              showLoginText = ''
+            "
+            >APPLY NOW</span
+          >
+        </div>
+      </div>
+      <div class="info-text" [class]="translate_login_form">
+        <div class="deadline-date">
+          <span>DEADLINE IS:&nbsp;</span
+          >30&nbsp;/&nbsp;DECEMBER&nbsp;/&nbsp;2022
+        </div>
+        <h3>REGISTER AS COMPETITOR TO JOIN FEKRA COMPETATION</h3>
+        <ul>
+          <li>Please fill in all the required Fields.</li>
+          <li>
+            Please make sure that all the information you have entered is
+            correct.
+          </li>
+          <li>Please make sure to upload your required documents.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reg-form" [class]="hideLogForm">
+      <div class="login">
+        <div>Already Registered?</div>
+        <button
+          (click)="
+            hideLogForm = 'hide-log-form';
+            moveRegInfo = 'move-reg-info';
+            translate_login_form = 'translate-login-form';
+            translate_logo = 'translate-logo';
+            showLoginText = 'show-login-text'
+          "
+        >
+          LOGIN
+        </button>
+      </div>
+      <div
+        class="forms"
+        [ngStyle]="{ transform: 'translateX(' + translate_form + 'vw)' }"
+      >
+        <div #first_form class="first-form">
+          <div class="form-row">
+            <h1>register as COMPETITOR</h1>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first_name">First Name</label>
+              <input type="text" id="first_name" />
+            </div>
+            <div class="form-group">
+              <label for="last_name">Last Name</label>
+              <input type="text" id="last_name" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date_of_birth">Date Of Birth</label>
+              <div class="date-of-birth">
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="DAY" />
+                </div>
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="MONTH" />
+                </div>
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="YEAR" />
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="place_of_birth">Place Of Birth</label>
+              <input type="text" id="place_of_birth" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nationality">Nationality</label>
+              <input type="text" id="nationality" />
+            </div>
+            <div class="form-group">
+              <label for="place_of_residence">Place Of Residence</label>
+              <input type="text" id="place_of_residence" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone_number">Phone Number / Mobile</label>
+              <input type="text" id="phone_number" />
+            </div>
+            <div class="form-group">
+              <label for="gender">Gender</label>
+              <div class="gender">
+                <div>
+                  <label for="MALE">MALE</label>
+                  <input type="radio" name="gender" id="MALE" />
+                </div>
+                <div>
+                  <label for="FEMALE">FEMALE</label>
+                  <input type="radio" name="gender" id="FEMALE" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="e-mail">E-mail</label>
+              <input type="text" id="e-mail" />
+            </div>
+            <div class="form-group">
+              <label for="confirm_e-mail">Confirm E-mail</label>
+              <input type="text" id="confirm_e-mail" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="text" id="password" />
+            </div>
+            <div class="form-group">
+              <label for="confirm_password">Confirm Password</label>
+              <input type="text" id="confirm_password" />
+            </div>
+          </div>
+          <div class="form-row" style="margin-top: 2vw">
+            <div></div>
+            <div>
+              <button class="next-btn" (click)="nextForm(first_form)">
+                NEXT
+              </button>
+            </div>
+          </div>
+        </div>
+        <div #second_form class="second-form">
+          <div class="form-row">
+            <h1>register as COMPETITOR</h1>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="scientific_qualification"
+                >Scientific qualification</label
+              >
+              <input type="text" id="scientific_qualification" />
+            </div>
+            <div class="form-group">
+              <label for="specialization">Specialization</label>
+              <input type="text" id="specialization" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="university">University</label>
+              <input type="text" id="university" />
+            </div>
+            <div class="form-group">
+              <label for="date_of_birth"
+                >Date Of obtaining the certificate</label
+              >
+              <div class="date-of-birth">
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="DAY" />
+                </div>
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="MONTH" />
+                </div>
+                <div>
+                  <input type="number" id="date_of_birth" placeholder="YEAR" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="current_post">Current post</label>
+              <input type="text" id="current_post" />
+            </div>
+            <div class="form-group">
+              <label for="training_courses">Training courses</label>
+              <input type="text" id="training_courses" />
+            </div>
+          </div>
+          <div class="form-row"></div>
+          <div
+            class="form-row"
+            style="justify-content: center; margin-top: 5vw"
+          >
+            <div
+              class="form-group"
+              style="align-items: center; position: relative"
+            >
+              <label for="personal_photo">Upload a personal photo</label>
+              <input type="file" id="personal_photo" />
+              <img src="assets/svg/upload-svgrepo-com.svg" alt="" />
+            </div>
+          </div>
+          <div class="form-row" style="justify-content: center">
+            <div
+              class="form-group"
+              style="align-items: center; position: relative"
+            >
+              <label for="passport">Upload your Passport</label>
+              <input type="file" id="passport" />
+              <img
+                src="assets/svg/upload-svgrepo-com.svg"
+                style="right: 0.8vw"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="form-row" style="margin-top: 1vw">
+            <div>
+              <button class="prev-btn" (click)="prevForm(second_form)">
+                PREVIOUS
+              </button>
+            </div>
+            <div>
+              <button
+                class="next-btn"
+                [class]="translate_next_arrow"
+                (click)="nextForm(second_form)"
+              >
+                NEXT
+              </button>
+            </div>
+          </div>
+        </div>
+        <div #third_form class="third-form">
+          <div class="form-row">
+            <h1>register as COMPETITOR</h1>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <div class="text">
+                Here you can create your project,and upload it.<br />
+                you can always edit your project from
+                <span>projects</span> tap.<br />
+                Here we can write all the information about the project and how
+                to add it.
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" style="width: 100%">
+              <label for="project_title">Project title</label>
+              <input type="text" id="project_title" style="width: 100%" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" style="width: 100%">
+              <label for="explanation_of_the_project"
+                >Explanation of the project (does not exceed three lines)</label
+              >
+              <textarea
+                name="explanation_of_the_project"
+                id="explanation_of_the_project"
+                style="width: 100%; height: 6.9275vw"
+              ></textarea>
+            </div>
+          </div>
+          <div class="form-row" style="justify-content: center">
+            <div
+              class="form-group"
+              style="align-items: center; position: relative"
+            >
+              <label for="personal_project"
+                >Download the file, fill it and then upload it</label
+              >
+              <input type="file" id="personal_project" />
+              <img
+                src="assets/svg/upload-svgrepo-com.svg"
+                style="right: 5.5vw"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="form-row" style="justify-content: center">
+            <div
+              class="form-group"
+              style="align-items: center; position: relative"
+            >
+              <a routerLink="/home">fekra terms & conditions</a>
+              <div class="form-checkbox">
+                <label for="fekra_terms">I AGREE</label>
+                <input type="checkbox" id="fekra_terms" />
+              </div>
+            </div>
+          </div>
+          <div class="form-row" style="margin-top: 2vw">
+            <div>
+              <button class="prev-btn" (click)="prevForm(third_form)">
+                PREVIOUS
+              </button>
+            </div>
+            <div>
+              <button class="finish-btn" (click)="submitForm()">FINISH</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="steppers">
+        <div class="stepper active-form" id="stepper_1">1</div>
+        <div class="stepper" id="stepper_2">2</div>
+        <div class="stepper" id="stepper_3">3</div>
+      </div>
+    </div>
+  </div>
+</section>

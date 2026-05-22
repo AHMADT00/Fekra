@@ -16,7 +16,7 @@
         <path id="Path_1" data-name="Path 1" d="M13.191,27.955q5.191-4.719,5.191-12.977T13.191,2Q8,6.719,8,14.977T13.191,27.955Z" transform="translate(1.786 0)" fill="none" stroke="#069feb" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
         <path id="Path_2" data-name="Path 2" d="M2.5,9H27.157M2.5,16.786H27.157" transform="translate(0.149 2.084)" fill="none" stroke="#069feb" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
       </g>
-      <text id="عربي" transform="translate(1790 72)" fill="#fff" font-size="20" font-family="Somar-Bold, Somar" font-weight="700"><tspan x="0" y="0">عربي</tspan></text>
+      <text id="عربي" transform="translate(1790 72)" fill="#fff" font-size="16" font-family="Segoe UI" font-weight="bold"><tspan x="0" y="0">عربي</tspan></text>
     </g>
   </g>
 </svg>

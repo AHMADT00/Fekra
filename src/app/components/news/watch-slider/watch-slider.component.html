@@ -1,0 +1,11 @@
+<p-carousel
+  [value]="channels"
+  [numVisible]="12"
+  [numScroll]="1"
+  [responsiveOptions]="responsiveOptions"
+  [showIndicators]="false"
+>
+  <ng-template let-channel pTemplate="item">
+    <img class="channels-img" [src]="channel.img_path" alt="" />
+  </ng-template>
+</p-carousel>

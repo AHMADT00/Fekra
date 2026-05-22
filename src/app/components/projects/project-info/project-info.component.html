@@ -1,0 +1,30 @@
+<div class="judges-card">
+  <div>
+    <div class="image">
+      <div
+        [ngStyle]="{
+          'border-color': project.color
+        }"
+      >
+        <img [src]="project.img_path" alt="" />
+      </div>
+    </div>
+    <div class="info">
+      <div class="card-header">
+        <div></div>
+        <h1>{{ project.name }}</h1>
+        <img [src]="project.country_flag" alt="" />
+      </div>
+      <div class="card-specialization">
+        <div></div>
+        <h1>{{ project.specialization }}</h1>
+      </div>
+      <div class="content">
+        <div></div>
+        {{ project.descrption }}
+      </div>
+    </div>
+  </div>
+</div>
+<app-cotact-us></app-cotact-us>
+<app-projects-slider></app-projects-slider>

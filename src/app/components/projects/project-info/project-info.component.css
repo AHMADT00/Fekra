@@ -1,0 +1,94 @@
+.judges-card {
+  display: flex;
+  width: auto;
+  flex-direction: var(--direction);
+  margin: 10.41925vw 7.29165vw 0;
+}
+.judges-card > div {
+  display: flex;
+  flex-direction: var(--direction);
+}
+.image {
+  position: absolute;
+}
+.image div {
+  width: 24.505vw;
+  height: 24.505vw;
+  border-radius: 100%;
+  border: 4.933vw solid transparent;
+}
+.image div img {
+  width: 65%;
+  aspect-ratio: 1/1;
+  position: absolute;
+  bottom: 6vw;
+  right: 0;
+  border-radius: 100%;
+  left: 6vw;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  justify-content: space-between;
+  position: relative;
+}
+.card-header {
+  width: 100%;
+  position: absolute;
+  top: -2.64vw;
+  display: flex;
+  flex-direction: var(--direction);
+  align-items: center;
+}
+.card-header div {
+  width: 44.35vw;
+}
+.info .card-header h1 {
+  text-transform: uppercase;
+  font: normal normal bold 3.125vw/2.6045vw TheSansArabicBold;
+  color: var(--p-color);
+  margin: 0px;
+}
+.card-specialization {
+  display: flex;
+  flex-direction: var(--direction);
+}
+.card-specialization div {
+  width: 44.35vw;
+}
+.info .card-specialization h1 {
+  text-transform: uppercase;
+  font: normal normal normal 2.083333vw/2vw SegoeUI;
+  letter-spacing: -0.8px;
+  opacity: 0.5;
+  color: var(--p-color);
+  margin: 2.49vw 0px 6vw;
+}
+.info .content {
+  width: 100%;
+  margin-bottom: 1vw;
+  overflow-wrap: anywhere;
+  overflow-y: hidden;
+
+  font: normal normal 300 1.302085vw/2.6045vw TheSansArabic;
+  letter-spacing: 1.25px;
+
+  color: var(--p-color);
+  text-align: var(--text-align);
+  direction: var(--direction-text);
+  transition: max-height 0.6s ease-out;
+}
+.content div {
+  width: 44.35vw;
+  height: 26vw;
+  float: var(--text-align);
+}
+.card-header img {
+  width: 2.6045vw;
+  aspect-ratio: 1/1;
+  margin: 0 1.7vw;
+  border-radius: 100%;
+}

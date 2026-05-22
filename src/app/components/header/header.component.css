@@ -125,15 +125,16 @@ button {
   border: 1px solid #454545;
   border-radius: 10vw;
   color: #069feb;
-  transition: all 0.3s ease-in-out, background 1ms ease-in-out;
+  transition: all 0.4s ease-in-out;
   position: relative;
   overflow: hidden;
   z-index: 2;
   display: inline-block;
 }
+
 button:before {
   content: "";
-  position: absolute;
+  /* position: absolute;
   bottom: 0px;
   right: 0;
   width: 0;
@@ -142,20 +143,34 @@ button:before {
   transition: all 0.4s ease-in-out;
   border-radius: 10rem;
   z-index: -1;
-  opacity: 1;
+  opacity: 1; */
+
+  width: 17vw;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  border-radius: 10rem;
+  right: -14.4vw;
+  box-shadow: inset -14vw 0 0 0 #0854c2;
+  transition: all 0.4s ease-in-out;
+  transform-origin: center;
+  z-index: -1;
 }
 
 button:hover {
-  box-shadow: inset -140px 0 0 0 #0854c2;
+  /* box-shadow: inset -140px 0 0 0 #0854c2; */
   color: white;
   padding-right: 1.25vw;
   padding-left: 0.4166665vw;
 }
 
 button:hover:before {
-  width: 100%;
+  /* width: 100%;
   border-radius: 0;
-  opacity: 1;
+  opacity: 1; */
+
+  box-shadow: inset -400px 0 0 0 #0e9ee6;
+  transform: translateX(-9.6vw);
 }
 .light:hover {
   background-color: #077ad7;
@@ -167,4 +182,96 @@ button:hover:before {
 .dark_mode_btn {
   background-color: #474747;
   color: #ffffff;
+}
+:host::ng-deep .p-dialog {
+  position: absolute;
+  width: 22.344vw;
+  height: 24.115vw;
+  background-color: white;
+  box-shadow: 0 0.521vw 0.521vw #00000029;
+  top: 8.3vw;
+  right: 7.292vw;
+}
+:host::ng-deep .p-dialog::after {
+  content: "\25E2";
+  position: absolute;
+  top: -1.3vw;
+  right: 0.35vw;
+  color: white;
+  font-size: 2vw;
+  transform: rotateZ(-135deg);
+}
+.logIn-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.589vw 0 1.221vw;
+  justify-content: space-between;
+  height: 21.306vw;
+}
+.logIn-container > .dialog-header {
+  width: 16.146vw;
+  display: flex;
+  flex-direction: var(--direction);
+  padding: 0 3.099vw;
+}
+.logIn-container > .dialog-header > h2 {
+  margin: 0;
+  font: normal normal normal 1.094vw/1.458vw TheSansArabicBold;
+  letter-spacing: 0px;
+  color: #069feb;
+  margin-bottom: 1.98vw;
+}
+.logIn-container > input {
+  border: unset;
+  border-bottom: 1px solid #707070;
+  width: 16.146vw;
+  font: normal normal normal 0.938vw/1.25vw SegoeUI;
+  letter-spacing: 0px;
+  color: #707070;
+  margin: 0 0 2.364vw;
+  padding: 0 0 0.4vw;
+}
+.logIn-container > input:focus-visible {
+  border: unset;
+  outline: unset;
+  border-bottom: 1px solid #707070;
+}
+.logIn-container > hr {
+  width: 16.146vw;
+  color: #707070;
+  margin: 1.592vw 0 1.221vw;
+}
+.logIn-container > button {
+  width: 16.146vw;
+}
+.logIn-container > button svg {
+  transform: translateX(7vw);
+  transition: transform 0.5s ease-in-out;
+  color: white;
+  z-index: 3;
+  position: absolute;
+  top: 0.8vw;
+}
+.logIn-container > button:hover svg {
+  transform: translateX(3.3vw);
+}
+.logIn-container > a {
+  font: normal normal normal 0.938vw/1.25vw SegoeUI;
+  color: #707070;
+  letter-spacing: 0px;
+  margin: 0;
+  margin-top: 1.592vw;
+}
+.logIn-container > .apply-now {
+  font: normal normal normal 0.938vw/1.25vw SegoeUI;
+  color: #707070;
+  letter-spacing: 0px;
+}
+.logIn-container .apply-now > span {
+  font: normal normal normal 0.99vw/1.354vw SegoeUIBold;
+  color: #069feb;
+  text-decoration: underline;
+  letter-spacing: 0px;
+  cursor: pointer;
 }

@@ -1,0 +1,251 @@
+.news {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10.9375vw 0 10.78125vw;
+  height: 27.24vw;
+  transition: all 500ms ease-in-out;
+  position: relative;
+}
+.Fekra_Video {
+  width: 100vw;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+}
+.news > img {
+  height: 11.309vw;
+}
+.text {
+  font: normal normal 300 1.40625vw/1.7vw TheSansArabic;
+  letter-spacing: 2.7px;
+  color: #ffffff;
+  transition: all 500ms ease-in-out;
+  padding: 3.2235vw 0 4.53125vw;
+  text-align: var(--text-align);
+}
+.text span {
+  font-weight: bold !important;
+  font-family: TheSansArabicBold;
+  color: #069feb;
+}
+.buttons {
+  display: flex;
+}
+.news .buttons .news-button {
+  width: 6.3545vw;
+  height: 6.3545vw;
+  border-radius: 100%;
+  margin: 0 0.8854vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #283b57;
+  flex-direction: column;
+  position: relative;
+  cursor: pointer;
+  transition: all 500ms ease-in-out;
+}
+.news .buttons .news-button p {
+  font: normal normal 300 0.729165vw/1.823vw TheSansArabic;
+  letter-spacing: 0.81px;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  transition: transform 500ms ease-in-out, opacity 500ms ease-in-out;
+  bottom: 0.1vw;
+}
+.after-click-p {
+  position: fixed !important;
+  bottom: 11.5vw !important;
+  left: 14.7vw;
+  transform: scale(3.5) translateY(2.65vw);
+}
+.after-click-text {
+  padding: 2.74vw 0 3.125vw;
+  font: normal normal 300 1.145835vw/1.511vw TheSansArabic;
+}
+.tab-first-text {
+  font: normal normal 300 1.302085vw/2.6045vw TheSansArabic;
+  color: var(--p-color);
+  padding: 0 7.29165vw 3.75vw;
+}
+.tab-last-text {
+  font: normal normal 300 1.302085vw/2.6045vw TheSansArabic;
+  color: var(--p-color);
+  padding: 3.75vw 7.29165vw 0;
+}
+.tab-slider {
+  height: 22.597vw;
+  width: auto;
+  background-color: white;
+  padding: 1.727085vw 6vw 0.885415vw;
+}
+.image_gallery_tab,
+.newspaper_tab {
+  padding: 3.59375vw 0;
+}
+.image_gallery_tab .image-describe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 4.010415vw;
+}
+.image-describe > img {
+  height: 32.6045vw;
+  width: 57.917vw;
+}
+.tab-video {
+  margin-bottom: 1.5625vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tab-watch-video {
+  margin-bottom: 2.65625vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tab-video .text {
+  width: 57.917vw;
+  padding: 1.197915vw 0;
+  display: flex;
+  flex-direction: var(--direction);
+}
+.tab-watch-video .text {
+  width: 57.917vw;
+  padding: 1.197915vw 0;
+  display: flex;
+  flex-direction: var(--direction);
+}
+.tab-video .text .episode {
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  color: var(--p-color);
+  letter-spacing: 0.287vw;
+  margin: 0 7.60415vw;
+}
+.tab-video .text .video-title {
+  font: normal normal bold 1.5625vw/2.032vw TheSansArabicBold;
+  color: var(--p-color);
+  letter-spacing: 0.287vw;
+  width: 11vw;
+}
+.tab-watch-video .text .episode {
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  color: var(--p-color);
+  letter-spacing: 0.287vw;
+  margin: 0px 1.60415vw;
+}
+.tab-watch-video .text .video-title {
+  font: normal normal bold 1.5625vw/2.032vw TheSansArabicBold;
+  color: var(--p-color);
+  letter-spacing: 0.287vw;
+  width: 16vw;
+}
+.tab-watch-video .video {
+  height: 32.6045vw;
+  width: 57.917vw;
+}
+.tab-video .video {
+  height: 32.6045vw;
+  width: 57.917vw;
+}
+.image_gallery_tab .image-describe > h1 {
+  margin: 0;
+  margin-bottom: 1.458333vw;
+  font: normal normal bold 1.822915vw/2.344vw THeSansArabicBold;
+  color: var(--p-color);
+  letter-spacing: 0.365vw;
+}
+.image_gallery_tab .image-describe > p {
+  margin: 0;
+  margin-bottom: 1.458333vw;
+  font: normal normal 300 1.5625vw/2.032vw THeSansArabic;
+  color: var(--p-color);
+  letter-spacing: 0.29vw;
+}
+.newspaper_tab h1 {
+  margin: 0;
+  margin-bottom: 3.072915vw;
+  font: normal normal bold 1.822915vw/2.344vw THeSansArabicBold;
+  color: var(--p-color);
+  letter-spacing: 0.365vw;
+  padding: 0 0 0 7.29165vw;
+}
+.tab-video-slider {
+  height: 14.375vw;
+  width: auto;
+  background-color: white;
+  padding: 1.5625vw 6vw 3.645835vw;
+}
+.tab-watch-slider {
+  height: 3.125vw;
+  width: auto;
+  background-color: white;
+  padding: 1.5625vw 6vw;
+}
+.youtube-watch {
+  height: 6.094vw;
+  padding: 2.5vw 0 2.65625vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.youtube-watch > div {
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  color: var(--p-color);
+  letter-spacing: 0px;
+}
+.youtube-watch > button {
+  width: 12.188vw;
+  padding: 0;
+  height: 2.6045vw;
+  border-radius: 10vw;
+  border: 1px solid #454545;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+.youtube-watch button > img {
+  transition: transform 0.2s ease-in-out;
+  width: 55%;
+  height: 100%;
+}
+.arrow-youtube {
+  position: relative;
+}
+.arrow-youtube svg {
+  transform: translateX(2.9vw);
+  position: absolute;
+  top: -0.6vw;
+  transition: all 0.2s ease-in-out;
+  opacity: 0;
+}
+.youtube-watch > button:hover .arrow-youtube svg {
+  transform: translateX(-0.1vw);
+  opacity: 1;
+}
+.youtube-watch > button:hover > img {
+  transform: translateX(-1.7vw);
+}
+.text-channels {
+  margin-top: 4.583335vw;
+  font: normal normal 300 1.5625vw/2.032vw TheSansArabic;
+  color: var(--p-color);
+  letter-spacing: 0px;
+}
+.text-channels > span {
+  font: normal normal bold 1.5625vw/2.032vw TheSansArabicBold;
+}

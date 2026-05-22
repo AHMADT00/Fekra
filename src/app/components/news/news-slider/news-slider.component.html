@@ -1,0 +1,19 @@
+<p-carousel
+  [value]="news"
+  [numVisible]="5"
+  [numScroll]="1"
+  [responsiveOptions]="responsiveOptions"
+  [showIndicators]="true"
+>
+  <ng-template let-newss pTemplate="item">
+    <div class="news-card" (click)="showProjectInfo(newss.id)">
+      <div class="images">
+        <img [src]="newss.img_path" alt="" />
+      </div>
+      <div class="info">
+        <h2>{{ newss.name }}</h2>
+        <p>{{ newss.descrption | slice: 0:40 }}...</p>
+      </div>
+    </div>
+  </ng-template>
+</p-carousel>

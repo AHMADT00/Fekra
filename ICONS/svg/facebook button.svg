@@ -1,7 +1,0 @@
-<svg id="facebook_button" data-name="facebook button" xmlns="http://www.w3.org/2000/svg" width="43" height="43" viewBox="0 0 43 43">
-  <g id="Ellipse_20" data-name="Ellipse 20" fill="#fff" stroke="#fff" stroke-width="1">
-    <circle cx="21.5" cy="21.5" r="21.5" stroke="none"/>
-    <circle cx="21.5" cy="21.5" r="21" fill="none"/>
-  </g>
-  <path id="facebook" d="M9.08,8.213H6v4.106H9.08V24.639h5.133V12.319h3.739l.368-4.106H14.213V6.5c0-.98.2-1.368,1.145-1.368h2.962V0H14.41C10.718,0,9.08,1.625,9.08,4.738Z" transform="translate(9.34 9.361)" fill="#069feb"/>
-</svg>
